@@ -2,7 +2,7 @@
 by Loryane Lanne (Lory) · @ahumanaiof
 
 I made this folder for my talk at CASE 2026 in São Paulo ("AI employees: how to build an AI team to sell, serve and operate better").
-It's the "manual" for a small team of AI sales employees. Free. Copy it, change it, make it yours.
+It's a **starter kit**: the "manual" for a small team of AI sales employees, with templates you fill in with how YOU sell. Free. Copy it, change it, make it yours.
 
 The mental model I teach:
 **platform = the office · project = the room · orchestrator = the manager · skill = the manual · .md file = the written instruction · connector (MCP) = the key · artifact = the delivered work**
@@ -47,7 +47,7 @@ Write like you're explaining to an intern. **If an intern wouldn't get it, the A
 Change the company name, the tone of voice, the value above which a human takes over, and the "never" list.
 
 ## Step 3 · Load it
-**Claude:** create a Project, paste `CLAUDE.md` into the project instructions, upload the `base/` folder. In Settings > Skills, upload each folder in `skills/` as a skill (one zip per folder).
+**Claude:** create a Project, paste `CLAUDE.md` into the project instructions, upload the `base/` folder. In Settings > Skills, upload each folder in `skills/` as a skill, one zip per folder. To make the zip: on Mac, right-click the folder (for example `skills/qualify`) > Compress; on Windows, right-click > Send to > Compressed folder; in a terminal, `cd skills && zip -r qualify.zip qualify`.
 **ChatGPT:** create a Project, paste `CLAUDE.md` into the instructions, upload `base/` and the five `SKILL.md` files as project files.
 
 ⚠️ If your screen looks different: menus change all the time. Look for "Project", "Instructions" and "Skills" or "Files". The idea stays the same.
@@ -85,4 +85,5 @@ Every week, read 10 conversations and fix the manual.
 - Add a skill for after-sales (onboarding, reviews).
 - Ask the orchestrator for a lead dashboard (hot, warm, cold) as an artifact.
 
-License: free to use and adapt. A credit to @ahumanaiof is appreciated, never required.
+## License
+MIT (see `LICENSE`). Free to use and adapt. A credit to @ahumanaiof is appreciated, never required.
